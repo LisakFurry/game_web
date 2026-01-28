@@ -1,0 +1,187 @@
+*{
+    scroll-behavior: smooth;
+}
+
+body{
+    background: #a37957;
+    margin: 0;
+}
+
+.main-img{
+    width:1521px;
+    height:500px;
+    margin: 0;
+}
+
+.navbar{
+    background-color: firebrick;
+    border: 15px solid crimson;
+    padding-top: 18px;
+    padding-bottom: 18px;
+    margin: 0;
+}
+
+.nav-link{
+    list-style: none;
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    margin: 0;
+}
+
+.nav-link a {
+    text-decoration: none;
+    color: white;
+    font-size: 24px;
+}
+
+.nav-link a:hover {
+    color: black;
+}
+
+h1{
+    text-align: center;
+    font-size: 64px;
+}
+
+h2 {
+    text-align: left;
+    font-size: 39px;
+    margin: 10px;
+}
+
+h3 {
+    font-size: 30px;
+    margin: 0;
+}
+
+p {
+    line-height: 1.3;
+    font-size: 20px;
+    text-align: start;
+    margin-left: 10px;
+}
+
+hr {
+    color: black;
+}
+
+.gallery{
+    display: flex;
+    flex-wrap: wrap;
+    align-content: start;
+    justify-content: space-between;
+    margin-right: 10px;
+    margin-left: 10px;
+    gap: 16px;
+}
+
+li {
+    font-size: 25px;
+}
+
+.expansions li{
+    list-style-type: disc;
+}
+
+
+.recenze-card {
+    width: 410px;
+    height: 500px;
+    background-color: #1b2838;
+    text-align: center;
+    margin: auto;
+    border: 10px solid #16202d;
+    border-radius: 10px;
+}
+
+.recenze-card p {
+    text-align: center;
+}
+
+
+.recenze {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: start;
+    justify-content: space-between;
+}
+
+.studio{
+    display: flex;
+    align-items: center;
+    margin: 10px;
+
+}
+
+.studio p{
+    margin: 0;
+    margin-left: 10px;
+}
+
+.links{
+    text-align: center;
+    gap: 16px;
+}
+
+.Paradox{
+    font-size: 20px;
+    color: white;
+    background-color: black;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.Paradox a {
+    text-decoration: none;
+    color: white;
+}
+
+.Paradox:hover{
+    background-color: white;
+    color: black;
+    cursor: pointer;
+}
+
+.Paradox:hover a{
+    background-color: white;
+    color: black;
+    cursor: pointer;
+}
+
+
+.Steam {
+    font-size: 20px;
+    color: white;
+    background-color: midnightblue;
+    text-decoration: none;
+    margin: 10px;
+}
+.Steam a {
+    text-decoration: none;
+    color: white;
+}
+
+
+.Steam:hover {
+    background-color: white;
+    color: midnightblue;
+    cursor: pointer;
+}
+
+.Steam:hover a{
+    background-color: white;
+    color: midnightblue;
+    cursor: pointer;
+}
+
+.main-footer{
+    text-align: center;
+    color: white;
+    background-color: firebrick;
+    border: 15px solid crimson;
+}
+
+.main-footer p{
+    text-align: center;
+}
