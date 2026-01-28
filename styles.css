@@ -1,3 +1,7 @@
+ root{
+     --White: hsl(0, 0%, 100%);
+ }
+
 *{
     scroll-behavior: smooth;
 }
